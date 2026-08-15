@@ -357,6 +357,9 @@ textarea.form-control {
 
 /* Responsive */
 @media (max-width: 768px) {
+  .navbar .container {
+    flex-direction: row-reverse;
+  }
   .nav-links {
     display: none;
     flex-direction: column;
@@ -373,6 +376,10 @@ textarea.form-control {
   }
   .hamburger {
     display: block;
+  }
+  .hero, .page-header {
+    background-size: auto, contain;
+    background-color: var(--primary-color);
   }
   .hero-content h1 {
     font-size: 2.2rem;
