@@ -123,14 +123,18 @@
         <div class="container" style="max-width: 600px;">
             <h2 class="section-title text-center">Leave Feedback</h2>
             <form id="feedback-form" style="margin-top: 2rem;">
+                <!-- FormSubmit config -->
+                <input type="hidden" name="_subject" value="New Feedback from Bliss Paints Website">
+                <input type="hidden" name="_captcha" value="false">
+                
                 <div class="form-group">
-                    <input type="text" class="form-control" placeholder="Your Name" required>
+                    <input type="text" name="name" class="form-control" placeholder="Your Name" required>
                 </div>
                 <div class="form-group">
-                    <input type="email" class="form-control" placeholder="Your Email (Optional)">
+                    <input type="email" name="email" class="form-control" placeholder="Your Email (Optional)">
                 </div>
                 <div class="form-group">
-                    <select class="form-control" required>
+                    <select name="topic" class="form-control" required>
                         <option value="">Select a Product/Service</option>
                         <option value="paint">Paint Products</option>
                         <option value="service">Painting Services</option>
@@ -139,7 +143,7 @@
                     </select>
                 </div>
                 <div class="form-group">
-                    <textarea class="form-control" placeholder="Your Feedback" required></textarea>
+                    <textarea name="message" class="form-control" placeholder="Your Feedback" required></textarea>
                 </div>
                 <button type="submit" class="btn btn-primary w-100">Submit Feedback</button>
                 <div id="form-status" style="margin-top: 1rem; text-align: center;"></div>
