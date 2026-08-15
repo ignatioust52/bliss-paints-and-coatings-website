@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bliss Paints & Coatings provides high-quality paints, professional painting, and construction management in Uganda.">
+    <title>Bliss Paints & Coatings | Quality Paints, Painting & Construction in Uganda</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="icon" type="image/png" href="assets/brand/BLISS colour.png">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container" style="display: flex; align-items: center; justify-content: space-between;">
+            <a href="index.html" class="logo" aria-label="Bliss Paints Home">
+                <img src="assets/brand/BLISS PAITS LOGO.png" alt="Bliss Paints & Coatings Logo">
+            </a>
+            <button class="hamburger" aria-label="Toggle navigation">&#9776;</button>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="products.html">Products</a>
+                <a href="services.html">Services</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-content container">
+            <h1>COLOUR YOUR WORLD WITH QUALITY.</h1>
+            <div class="typing-text"></div>
+            <div style="margin-top: 2rem;">
+                <a href="products.html" class="btn btn-primary" style="margin-right: 1rem;">Explore Our Products</a>
+                <a href="contact.html" class="btn btn-secondary">Talk to Us</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Introduction Section -->
+    <section class="section text-center">
+        <div class="container" style="max-width: 800px;">
+            <h2 class="section-title">Welcome to Bliss Paints & Coatings</h2>
+            <h3 class="section-subtitle">Based in Gita, Kasangati, Kampala Region</h3>
+            <p style="font-size: 1.1rem; color: var(--bliss-grey);">We are Uganda's premier provider of top-tier paint production, professional painting services, and comprehensive construction and site management. Our commitment is to deliver quality, durability, and a beautiful finish to every project we undertake.</p>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section bg-light" id="services">
+        <div class="container text-center">
+            <h2 class="section-title">Our Services</h2>
+            <div class="grid-4" style="margin-top: 3rem;">
+                <div class="service-card">
+                    <div class="service-card-icon">&#127912;</div>
+                    <h3>Paint Production</h3>
+                    <p>High-quality, durable paint manufacturing tailored for African conditions.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-card-icon">&#128364;</div>
+                    <h3>Professional Painting</h3>
+                    <p>Expert application for residential, commercial, and industrial properties.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-card-icon">&#127975;</div>
+                    <h3>Construction Works</h3>
+                    <p>Comprehensive construction and site management solutions.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-card-icon">&#128218;</div>
+                    <h3>Painting Lessons</h3>
+                    <p>Learn the art of painting and paint production from industry experts.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products Section -->
+    <section class="section">
+        <div class="container text-center">
+            <h2 class="section-title">Featured Products</h2>
+            <h3 class="section-subtitle">Discover our premium range of coatings</h3>
+            <div id="featured-products" class="grid-3" style="margin-top: 2rem; text-align: left;">
+                <!-- Product cards injected by JS -->
+            </div>
+            <div style="margin-top: 3rem;">
+                <a href="products.html" class="btn btn-secondary">View All Products</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Bliss -->
+    <section class="section bg-primary text-center" style="color: var(--text-light);">
+        <div class="container">
+            <h2 class="section-title" style="color: var(--text-light);">Why Choose Bliss?</h2>
+            <div class="grid-3" style="margin-top: 3rem;">
+                <div>
+                    <h3 style="color: var(--bliss-yellow);">Premium Quality</h3>
+                    <p>Formulated for durability and excellent coverage in all weather conditions.</p>
+                </div>
+                <div>
+                    <h3 style="color: var(--bliss-yellow);">Expert Teams</h3>
+                    <p>Experienced professionals dedicated to transforming your spaces.</p>
+                </div>
+                <div>
+                    <h3 style="color: var(--bliss-yellow);">Comprehensive Service</h3>
+                    <p>From production to application and site management, we handle it all.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Feedback Section -->
+    <section class="section bg-light">
+        <div class="container" style="max-width: 600px;">
+            <h2 class="section-title text-center">Leave Feedback</h2>
+            <form id="feedback-form" style="margin-top: 2rem;">
+                <div class="form-group">
+                    <input type="text" class="form-control" placeholder="Your Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" class="form-control" placeholder="Your Email (Optional)">
+                </div>
+                <div class="form-group">
+                    <select class="form-control" required>
+                        <option value="">Select a Product/Service</option>
+                        <option value="paint">Paint Products</option>
+                        <option value="service">Painting Services</option>
+                        <option value="construction">Construction Works</option>
+                        <option value="training">Training Lessons</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <textarea class="form-control" placeholder="Your Feedback" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary w-100">Submit Feedback</button>
+                <div id="form-status" style="margin-top: 1rem; text-align: center;"></div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <img src="assets/brand/BLISS PAITS LOGO.png" alt="Bliss Logo" style="height: 60px; filter: brightness(0) invert(1); margin-bottom: 1rem;">
+                    <p style="color: var(--bliss-light);">Colour your world with quality. Premium paints and professional construction services in Uganda.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="products.html">Our Products</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Information</h4>
+                    <ul>
+                        <li>Gita, Kasangati, Kampala Region</li>
+                        <li>Uganda</li>
+                        <li style="margin-top: 1rem;"><strong>+256 785 668 211</strong></li>
+                        <li><strong>+256 704 402 275</strong></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Bliss Paints & Coatings. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+    <script src="js/products.js"></script>
+    <script src="js/home.js"></script>
+</body>
+</html>

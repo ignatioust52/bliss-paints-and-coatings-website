@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Products | Bliss Paints & Coatings</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="icon" type="image/png" href="assets/brand/BLISS colour.png">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container" style="display: flex; align-items: center; justify-content: space-between;">
+            <a href="index.html" class="logo">
+                <img src="assets/brand/BLISS PAITS LOGO.png" alt="Bliss Paints Logo">
+            </a>
+            <button class="hamburger">&#9776;</button>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="products.html">Products</a>
+                <a href="services.html">Services</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="section bg-primary text-center" style="padding-top: 120px; color: var(--text-light);">
+        <div class="container">
+            <h1 style="color: var(--text-light); font-size: 3rem;">Our Product Catalogue</h1>
+            <p style="font-size: 1.2rem; color: var(--bliss-yellow);">Premium quality paints for every surface</p>
+        </div>
+    </header>
+
+    <!-- Products Grid -->
+    <section class="section bg-light">
+        <div class="container">
+            <div id="all-products" class="grid-3">
+                <!-- Products injected by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <img src="assets/brand/BLISS PAITS LOGO.png" alt="Bliss Logo" style="height: 60px; filter: brightness(0) invert(1); margin-bottom: 1rem;">
+                    <p style="color: var(--bliss-light);">Colour your world with quality. Premium paints and professional construction services in Uganda.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="products.html">Our Products</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Information</h4>
+                    <ul>
+                        <li>Gita, Kasangati, Kampala Region</li>
+                        <li>Uganda</li>
+                        <li style="margin-top: 1rem;"><strong>+256 785 668 211</strong></li>
+                        <li><strong>+256 704 402 275</strong></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Bliss Paints & Coatings. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/products.js"></script>
+</body>
+</html>
