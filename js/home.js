@@ -59,17 +59,29 @@ document.addEventListener('DOMContentLoaded', () => {
         }, 5000); // Change image every 5 seconds
     }
 
-    // Feedback Form Submission (Mock)
+    // Feedback Form Submission (AJAX FormSubmit)
     const feedbackForm = document.getElementById('feedback-form');
     if (feedbackForm) {
         feedbackForm.addEventListener('submit', (e) => {
             e.preventDefault();
             const formStatus = document.getElementById('form-status');
-            formStatus.innerHTML = "<p style='color: green;'>Thank you! Your feedback has been received.</p>";
-            feedbackForm.reset();
-            setTimeout(() => {
-                formStatus.innerHTML = "";
-            }, 5000);
+            const formData = new FormData(feedbackForm);
+
+            formStatus.innerHTML = "<p style='color: #8c808e; font-weight: 600;'>Sending feedback...</p>";
+
+            fetch("https://formsubmit.co/ajax/blisspaintsandcoatings@gmail.com", {
+                method: "POST",
+                body: formData
+            })
+            .then(response => response.json())
+            .then(data => {
+                formStatus.innerHTML = "<p style='color: green; font-weight: 600;'>Thank you! Your feedback has been received.</p>";
+                feedbackForm.reset();
+                setTimeout(() => { formStatus.innerHTML = ""; }, 5000);
+            })
+            .catch(error => {
+                formStatus.innerHTML = "<p style='color: red; font-weight: 600;'>Oops! There was a problem sending your feedback.</p>";
+            });
         });
     }
 });
