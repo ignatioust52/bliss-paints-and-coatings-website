@@ -11,7 +11,7 @@ const productsData = [
         id: "p2",
         name: "Weather Guard",
         slug: "weather-guard",
-        image: "assets/products/BLISS WEATHER GUARD LABEL4.jpg",
+        image: "assets/products/WEATHER GUARD.png",
         description: "Durable exterior paint offering superior protection against harsh weather.",
         category: "Exterior"
     },
@@ -19,7 +19,7 @@ const productsData = [
         id: "p3",
         name: "Vinyl Silk Paint",
         slug: "vinyl-silk-paint",
-        image: "assets/products/VINYLSILK PAINT.png",
+        image: "assets/products/VINYL SILK PAINT.png",
         description: "Premium silk finish paint, washable and perfect for high-traffic areas.",
         category: "Interior"
     },
@@ -27,7 +27,7 @@ const productsData = [
         id: "p4",
         name: "Bliss Undercoat",
         slug: "bliss-undercoat",
-        image: "assets/products/bLISS UNDER.png",
+        image: "assets/products/BLISS  UNDERCOAT.png",
         description: "High-build undercoat for an excellent foundation on interior and exterior surfaces.",
         category: "Primer"
     },
@@ -35,9 +35,17 @@ const productsData = [
         id: "p5",
         name: "Bliss Vinyl Matt",
         slug: "bliss-vinyl-matt",
-        image: "assets/products/BLISS MATT.png",
+        image: "assets/products/BLISS VINYL MATT.png",
         description: "Rich, flat matt finish perfect for hiding surface imperfections.",
         category: "Interior"
+    },
+    {
+        id: "p6",
+        name: "Italian Stucco",
+        slug: "italian-stucco",
+        image: "assets/products/ITALIAN STUCCO.png",
+        description: "Refined decorative finish with an ultra-smooth surface for a luxurious sense of depth.",
+        category: "Decorative"
     }
 ];
 
