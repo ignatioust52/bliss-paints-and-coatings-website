@@ -43,6 +43,22 @@ document.addEventListener('DOMContentLoaded', () => {
         setTimeout(type, 1000);
     }
 
+    // Hero Background Rotation
+    const heroSection = document.querySelector('.hero');
+    if (heroSection) {
+        const bgImages = [
+            'assets/hero/hero1.jpg',
+            'assets/hero/hero2.jpg',
+            'assets/hero/hero3.jpg'
+        ];
+        let currentBgIndex = 0;
+
+        setInterval(() => {
+            currentBgIndex = (currentBgIndex + 1) % bgImages.length;
+            heroSection.style.backgroundImage = `linear-gradient(rgba(48, 26, 52, 0.7), rgba(48, 26, 52, 0.7)), url('${bgImages[currentBgIndex]}')`;
+        }, 5000); // Change image every 5 seconds
+    }
+
     // Feedback Form Submission (Mock)
     const feedbackForm = document.getElementById('feedback-form');
     if (feedbackForm) {
