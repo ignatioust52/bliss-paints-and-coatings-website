@@ -339,3 +339,66 @@ function renderProductDetail(productId) {
     `;
     container.style.display = 'block';
 }
+
+// Color Visualizer Logic
+const colorPalette = [
+    { name: 'Bliss Pink', hex: '#ec1470' },
+    { name: 'Sunshine Yellow', hex: '#fedd16' },
+    { name: 'Royal Gold', hex: '#e1be1d' },
+    { name: 'Earthy Brown', hex: '#70572c' },
+    { name: 'Vibrant Orange', hex: '#f68540' },
+    { name: 'Soft Grey', hex: '#8c808e' },
+    { name: 'Midnight Purple', hex: '#301a34' },
+    { name: 'Ocean Blue', hex: '#0077b6' },
+    { name: 'Mint Green', hex: '#98c1d9' },
+    { name: 'Crimson Red', hex: '#d90429' },
+    { name: 'Olive Green', hex: '#556b2f' },
+    { name: 'Teal Depth', hex: '#008080' }
+];
+
+document.addEventListener('DOMContentLoaded', () => {
+    const swatchGrid = document.getElementById('swatch-grid');
+    const colorPreview = document.getElementById('color-preview');
+    const previewColorName = document.getElementById('preview-color-name');
+    const previewColorHex = document.getElementById('preview-color-hex');
+
+    if (swatchGrid && colorPreview) {
+        // Initialize swatches
+        swatchGrid.innerHTML = colorPalette.map((color, index) => `
+            <div class="color-swatch ${index === 0 ? 'active' : ''}" 
+                 style="background-color: ${color.hex};"
+                 data-name="${color.name}"
+                 data-hex="${color.hex}">
+            </div>
+        `).join('');
+
+        // Add click listeners to swatches
+        const swatches = swatchGrid.querySelectorAll('.color-swatch');
+        swatches.forEach(swatch => {
+            swatch.addEventListener('click', function() {
+                // Remove active class from all
+                swatches.forEach(s => s.classList.remove('active'));
+                
+                // Add active class to clicked
+                this.classList.add('active');
+                
+                // Update preview
+                const newName = this.getAttribute('data-name');
+                const newHex = this.getAttribute('data-hex');
+                
+                colorPreview.style.backgroundColor = newHex;
+                
+                // Slight animation for text
+                previewColorName.style.opacity = 0;
+                previewColorHex.style.opacity = 0;
+                
+                setTimeout(() => {
+                    previewColorName.textContent = newName;
+                    previewColorHex.textContent = newHex;
+                    previewColorName.style.opacity = 1;
+                    previewColorHex.style.opacity = 1;
+                }, 200);
+            });
+        });
+    }
+});

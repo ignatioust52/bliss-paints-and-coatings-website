@@ -61,6 +61,65 @@
         </div>
     </section>
 
+    <!-- Paint Calculator Section -->
+    <section class="section bg-light" id="paint-calculator">
+        <div class="container">
+            <div class="calculator-wrapper">
+                <div class="calculator-header text-center">
+                    <h2 class="section-title">Paint Coverage Calculator</h2>
+                    <p class="section-subtitle">Estimate how much paint you need for your project</p>
+                </div>
+                
+                <div class="calculator-grid">
+                    <!-- Calculator Form -->
+                    <div class="calculator-form">
+                        <div class="form-group">
+                            <label for="room-length">Room Length (meters)</label>
+                            <input type="number" id="room-length" class="form-control" placeholder="e.g. 5" min="0" step="0.1">
+                        </div>
+                        <div class="form-group">
+                            <label for="room-width">Room Width (meters)</label>
+                            <input type="number" id="room-width" class="form-control" placeholder="e.g. 4" min="0" step="0.1">
+                        </div>
+                        <div class="form-group">
+                            <label for="room-height">Room Height (meters)</label>
+                            <input type="number" id="room-height" class="form-control" placeholder="e.g. 3" min="0" step="0.1">
+                        </div>
+                        
+                        <div class="grid-2-col" style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                            <div class="form-group">
+                                <label for="num-doors">Number of Doors</label>
+                                <input type="number" id="num-doors" class="form-control" placeholder="0" min="0">
+                            </div>
+                            <div class="form-group">
+                                <label for="num-windows">Number of Windows</label>
+                                <input type="number" id="num-windows" class="form-control" placeholder="0" min="0">
+                            </div>
+                        </div>
+                        
+                        <button id="calculate-btn" class="btn btn-primary w-100" style="margin-top: 1rem;">Calculate Now</button>
+                    </div>
+                    
+                    <!-- Calculator Result -->
+                    <div class="calculator-result-panel">
+                        <h3>Estimated Paint Required</h3>
+                        <div class="result-circle">
+                            <span id="liters-result">0</span>
+                            <small>Liters</small>
+                        </div>
+                        <p class="result-details text-center">
+                            Total Paintable Area: <strong id="area-result">0</strong> m&sup2;<br>
+                            <span style="font-size: 0.85rem; color: var(--bliss-grey);">*Based on standard 12m&sup2;/liter coverage for 2 coats.</span>
+                        </p>
+                        <div class="text-center" style="margin-top: 1.5rem;">
+                            <a href="products.html" class="btn btn-secondary btn-sm w-100">Browse Products</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- Footer -->
     <footer>
         <div class="container">

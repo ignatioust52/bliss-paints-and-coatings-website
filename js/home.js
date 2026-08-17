@@ -84,4 +84,51 @@ document.addEventListener('DOMContentLoaded', () => {
             });
         });
     }
+
+    // Before & After Slider Logic
+    const sliderContainer = document.querySelector('.ba-slider');
+    const sliderHandle = document.querySelector('.ba-slider-handle');
+    const afterImage = document.querySelector('.ba-after');
+
+    if (sliderContainer && sliderHandle && afterImage) {
+        let isSliding = false;
+
+        const startSliding = (e) => {
+            isSliding = true;
+            sliderContainer.classList.add('sliding');
+        };
+
+        const stopSliding = () => {
+            isSliding = false;
+            sliderContainer.classList.remove('sliding');
+        };
+
+        const slide = (e) => {
+            if (!isSliding) return;
+            
+            // Get mouse/touch X coordinate relative to the container
+            const rect = sliderContainer.getBoundingClientRect();
+            let x = (e.touches ? e.touches[0].clientX : e.clientX) - rect.left;
+            
+            // Constrain x to the container width
+            x = Math.max(0, Math.min(x, rect.width));
+            
+            // Calculate percentage
+            const percentage = (x / rect.width) * 100;
+            
+            // Update widths/positions
+            sliderHandle.style.left = `${percentage}%`;
+            afterImage.style.width = `${percentage}%`;
+        };
+
+        // Mouse Events
+        sliderHandle.addEventListener('mousedown', startSliding);
+        window.addEventListener('mouseup', stopSliding);
+        window.addEventListener('mousemove', slide);
+
+        // Touch Events
+        sliderHandle.addEventListener('touchstart', startSliding);
+        window.addEventListener('touchend', stopSliding);
+        window.addEventListener('touchmove', slide);
+    }
 });
